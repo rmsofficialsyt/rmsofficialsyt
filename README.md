@@ -1,6 +1,4 @@
-# 💫 About Me:
-@HOUSEOFMUSA || @CITIMART 
-
+# 💫 HouseOfMusa || CITI MART
 
 ## 🌐 Socials:
 [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rmsofficialsyt@gmail.com) 
